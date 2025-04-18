@@ -4,8 +4,12 @@ Simple math solving
 
 Tells the time
 
-Tells the weather (currently not working right, but I'm working on it)
+Tells the weather (currently not working right)
 
 Tells jokes, riddles, and fun facts
 
 Tells the Daily News
+
+Tells quotes
+
+Has games
